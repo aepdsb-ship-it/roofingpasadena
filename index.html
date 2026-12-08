@@ -1,0 +1,1007 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#202b3b">
+
+<title>Professional Roof Care and Roofing Improvements in Pasadena</title>
+<meta name="description" content="Explore professional roofing solutions in Pasadena, including roof repairs, inspections, replacements, material selection, and maintenance for residential and commercial properties.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --dark: #202b3b;
+  --dark2: #34465c;
+  --green: #c48c60;
+  --lime: #e4bd94;
+  --cream: #f7f3ec;
+  --gray: #747a82;
+  --white: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--dark);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+}
+
+.announcement {
+  background: var(--green);
+  color: #202b3b;
+  padding: 10px 15px;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+header {
+  background: var(--dark);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 19px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: Manrope, sans-serif;
+  color: white;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.logo span {
+  color: var(--green);
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--green);
+  padding-bottom: 5px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 620px;
+  background:
+    linear-gradient(100deg, rgba(25,36,51,.95), rgba(25,36,51,.58), rgba(25,36,51,.12)),
+    url('https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=2000&q=85');
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+}
+
+.hero-inner {
+  max-width: 1200px;
+  padding: 90px 25px;
+  margin: auto;
+  width: 100%;
+}
+
+.hero-label {
+  color: var(--lime);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  color: white;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(42px, 6vw, 75px);
+  max-width: 850px;
+  line-height: 1.08;
+  letter-spacing: -3px;
+  margin-bottom: 24px;
+}
+
+.hero p {
+  max-width: 640px;
+  color: #e0e4e9;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 32px;
+  padding: 15px 27px;
+  background: var(--green);
+  color: var(--dark);
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: .3s;
+}
+
+.button:hover {
+  background: white;
+  transform: translateY(-4px);
+}
+
+/* ARTICLE */
+
+.article {
+  max-width: 1080px;
+  margin: auto;
+  padding: 95px 25px;
+}
+
+.intro {
+  max-width: 850px;
+  margin: auto;
+  padding-bottom: 85px;
+}
+
+.eyebrow {
+  color: #a36e45;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-family: Manrope, sans-serif;
+  font-size: clamp(29px, 4vw, 44px);
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  margin-bottom: 24px;
+}
+
+.article p {
+  font-size: 15.5px;
+  line-height: 2;
+  color: var(--gray);
+  margin-bottom: 21px;
+}
+
+.backlink {
+  color: #9a633c;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* IMAGE STACK */
+
+.gallery {
+  background: var(--dark);
+  color: white;
+  padding: 100px 15px 110px;
+  overflow: clip;
+}
+
+.gallery-heading {
+  max-width: 720px;
+  text-align: center;
+  margin: 0 auto 65px;
+}
+
+.gallery-heading .eyebrow {
+  color: var(--lime);
+}
+
+.gallery-heading h2 {
+  font-size: clamp(32px, 4vw, 48px);
+}
+
+.gallery-heading p {
+  color: #c0c9d3;
+  line-height: 1.9;
+  font-size: 15px;
+}
+
+.stack-container {
+  max-width: 1050px;
+  margin: auto;
+  padding-bottom: 120px;
+}
+
+.sticky-card {
+  position: sticky;
+  top: 105px;
+  height: 495px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.card-visual {
+  width: min(760px, 94%);
+  height: 420px;
+  border-radius: 15px;
+  position: relative;
+  overflow: hidden;
+  background: #34465c;
+  transform-origin: top center;
+  will-change: transform;
+  box-shadow: 0 25px 70px rgba(0,0,0,.4);
+}
+
+.card-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(0,0,0,.8), transparent 65%);
+  pointer-events: none;
+}
+
+.card-info {
+  position: absolute;
+  bottom: 28px;
+  left: 30px;
+  right: 30px;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+.card-info h3 {
+  font-family: Manrope, sans-serif;
+  font-size: clamp(20px, 3vw, 29px);
+  margin-bottom: 7px;
+}
+
+.card-info p {
+  color: #e0e4e9;
+  font-size: 13px;
+}
+
+.card-number {
+  color: var(--lime);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+/* CONTENT */
+
+.content-section {
+  padding: 70px 0;
+  border-bottom: 1px solid #e0d9cf;
+}
+
+.content-section h2 {
+  max-width: 750px;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.content-card {
+  background: white;
+  padding: 32px;
+  border-radius: 9px;
+  border: 1px solid #e9e1d8;
+  transition: .3s ease;
+}
+
+.content-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 40px rgba(32,43,59,.08);
+}
+
+.content-card .index {
+  color: #a36e45;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.content-card h3 {
+  font-family: Manrope, sans-serif;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.content-card p {
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+/* MATERIALS */
+
+.materials {
+  background: #eae2d7;
+  border-radius: 12px;
+  padding: 50px 35px;
+  margin: 55px 0;
+}
+
+.material-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-top: 35px;
+}
+
+.material {
+  border-left: 3px solid #b7835a;
+  padding: 5px 0 5px 20px;
+}
+
+.material h3 {
+  font-family: Manrope, sans-serif;
+  font-size: 18px;
+  margin-bottom: 9px;
+}
+
+.material p {
+  font-size: 14px;
+  margin: 0;
+}
+
+/* FINAL */
+
+.final {
+  background: var(--dark);
+  color: white;
+  padding: 90px 25px;
+  text-align: center;
+}
+
+.final h2 {
+  max-width: 750px;
+  margin: auto auto 20px;
+  font-size: clamp(30px, 4vw, 46px);
+}
+
+.final p {
+  max-width: 680px;
+  margin: auto;
+  color: #c0c9d3;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.final .button {
+  margin-top: 30px;
+}
+
+footer {
+  background: #151e2a;
+  color: #b8c0ca;
+  text-align: center;
+  padding: 28px 15px;
+  font-size: 12px;
+  line-height: 2;
+}
+
+footer span {
+  color: var(--lime);
+}
+
+/* REVEAL */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 700px) {
+  .hero {
+    min-height: 530px;
+  }
+
+  .hero h1 {
+    letter-spacing: -1.5px;
+  }
+
+  .sticky-card {
+    height: 390px;
+    top: 95px;
+  }
+
+  .card-visual {
+    height: 310px;
+    width: 95%;
+  }
+
+  .card-info {
+    left: 17px;
+    right: 17px;
+    bottom: 20px;
+  }
+
+  .content-grid,
+  .material-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .article {
+    padding: 65px 20px;
+  }
+
+  .materials {
+    padding: 35px 22px;
+  }
+
+  .gallery {
+    padding-top: 75px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+  QUALITY ROOFING • SMART PROPERTY IMPROVEMENTS • PASADENA, CA
+</div>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">ROOFING<span>.</span>INSIGHTS</div>
+    <a href="#article">EXPLORE THE GUIDE ↗</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-label">Professional Roofing and Property Care</div>
+
+    <h1>Protecting Pasadena Properties With Better Roofing Decisions</h1>
+
+    <p>
+      Discover practical roofing ideas, maintenance strategies,
+      and material choices that help residential and commercial
+      buildings remain protected throughout the years.
+    </p>
+
+    <a href="#article" class="button">Explore Roofing Insights ↗</a>
+  </div>
+</section>
+
+<main class="article" id="article">
+
+  <!-- INTRO -->
+
+  <section class="intro reveal">
+
+    <div class="eyebrow">01 / Building Protection</div>
+
+    <h2>A Reliable Roofing System Begins With the Right Decisions</h2>
+
+    <p>
+      A roof is one of the most important protective elements
+      of any property. It helps shield the building from rain,
+      sunlight, wind, and other outdoor conditions while
+      contributing to interior comfort and architectural appeal.
+      For homeowners and commercial property managers in Pasadena,
+      maintaining a dependable roofing system is an important
+      part of protecting their investment. Understanding the
+      roof's condition, choosing suitable materials, and arranging
+      timely maintenance can help prevent avoidable problems
+      and support better long-term performance.
+    </p>
+
+    <p>
+      When a property requires professional attention, exploring
+      <a class="backlink" href="https://roofingpasadena.us/" target="_blank" rel="noopener noreferrer">Professional Roofing Services in Pasadena</a>
+      can help owners learn more about repair options, installation,
+      inspections, replacement planning, and other roofing
+      considerations. Understanding the available services makes
+      it easier to prepare for a project and discuss suitable
+      solutions with qualified professionals.
+    </p>
+
+  </section>
+
+</main>
+
+<!-- STICKY ROOFING IMAGE SCROLL -->
+
+<section class="gallery">
+
+  <div class="gallery-heading reveal">
+    <div class="eyebrow">02 / Roofing and Architecture</div>
+
+    <h2>Where Exterior Design Meets Building Protection</h2>
+
+    <p>
+      Explore a collection of architectural exteriors and
+      residential construction details. Scroll through the
+      photographs and watch each image smoothly scale into
+      the layered visual stack.
+    </p>
+  </div>
+
+  <div class="stack-container" id="stackContainer">
+
+    <!-- IMAGE 1 -->
+
+    <div class="sticky-card">
+      <div class="card-visual">
+        <img
+          src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1500&q=85"
+          alt="Contemporary home exterior with carefully designed roofing and architectural details"
+          loading="lazy"
+        >
+        <div class="card-info">
+          <div>
+            <h3>Architectural Roofing</h3>
+            <p>Building protection with visual character</p>
+          </div>
+          <span class="card-number">01 / 05</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- IMAGE 2 -->
+
+    <div class="sticky-card">
+      <div class="card-visual">
+        <img
+          src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1500&q=85"
+          alt="Modern residential property with refined exterior construction"
+          loading="lazy"
+        >
+        <div class="card-info">
+          <div>
+            <h3>Residential Improvements</h3>
+            <p>Careful planning for long-lasting properties</p>
+          </div>
+          <span class="card-number">02 / 05</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- IMAGE 3 -->
+
+    <div class="sticky-card">
+      <div class="card-visual">
+        <img
+          src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1500&q=85"
+          alt="Elegant residential architecture and exterior finishing details"
+          loading="lazy"
+        >
+        <div class="card-info">
+          <div>
+            <h3>Exterior Craftsmanship</h3>
+            <p>Attention to the details that matter</p>
+          </div>
+          <span class="card-number">03 / 05</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- IMAGE 4 -->
+
+    <div class="sticky-card">
+      <div class="card-visual">
+        <img
+          src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1500&q=85"
+          alt="Beautiful modern home exterior surrounded by a landscaped property"
+          loading="lazy"
+        >
+        <div class="card-info">
+          <div>
+            <h3>Property Enhancement</h3>
+            <p>Improving the appearance of the building</p>
+          </div>
+          <span class="card-number">04 / 05</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- IMAGE 5 -->
+
+    <div class="sticky-card">
+      <div class="card-visual">
+        <img
+          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1500&q=85"
+          alt="Contemporary home showcasing coordinated exterior design and building materials"
+          loading="lazy"
+        >
+        <div class="card-info">
+          <div>
+            <h3>Long-Term Property Care</h3>
+            <p>Maintaining quality through consistent attention</p>
+          </div>
+          <span class="card-number">05 / 05</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<main class="article">
+
+  <!-- SECTION 3 -->
+
+  <section class="content-section reveal">
+
+    <div class="eyebrow">03 / Roofing Project Preparation</div>
+
+    <h2>How to Approach a Roofing Project With Confidence</h2>
+
+    <p>
+      A successful roofing project starts with understanding
+      the existing structure and identifying the work that
+      needs to be completed. Some properties may only require
+      attention to a small leak, while others might have aging
+      materials or widespread deterioration that makes a
+      replacement worth considering. A detailed assessment
+      helps distinguish between these situations.
+    </p>
+
+    <p>
+      Before approving a project, property owners should
+      understand the proposed materials, preparation work,
+      installation methods, estimated schedule, and cleanup
+      arrangements. Written estimates with clearly explained
+      details make comparisons easier and reduce the chance
+      of misunderstandings.
+    </p>
+
+    <div class="content-grid">
+
+      <div class="content-card">
+        <div class="index">01 / INSPECTION</div>
+        <h3>Evaluate the Roof</h3>
+        <p>
+          Identify leaks, damaged materials, loose flashing,
+          drainage issues, and signs of deterioration.
+        </p>
+      </div>
+
+      <div class="content-card">
+        <div class="index">02 / PLANNING</div>
+        <h3>Define the Project Scope</h3>
+        <p>
+          Determine whether repair, maintenance, restoration,
+          or complete replacement is appropriate.
+        </p>
+      </div>
+
+      <div class="content-card">
+        <div class="index">03 / ESTIMATING</div>
+        <h3>Understand the Costs</h3>
+        <p>
+          Compare written estimates and review materials,
+          labor, warranties, and project requirements.
+        </p>
+      </div>
+
+      <div class="content-card">
+        <div class="index">04 / EXECUTION</div>
+        <h3>Review Installation Quality</h3>
+        <p>
+          Pay attention to material placement, flashing,
+          waterproofing, drainage, and final cleanup.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SECTION 4 -->
+
+  <section class="materials reveal">
+
+    <div class="eyebrow">04 / Material Selection</div>
+
+    <h2>Finding Roofing Materials That Match Your Property</h2>
+
+    <p>
+      Every roofing material has different characteristics.
+      The right option depends on the roof's slope, building
+      design, budget, maintenance expectations, and performance
+      requirements. Comparing these factors helps property
+      owners make more informed decisions.
+    </p>
+
+    <div class="material-grid">
+
+      <div class="material">
+        <h3>Asphalt Shingle Roofing</h3>
+        <p>
+          A flexible residential roofing choice available in
+          different colors, textures, and architectural styles.
+        </p>
+      </div>
+
+      <div class="material">
+        <h3>Tile Roofing</h3>
+        <p>
+          Offers a distinctive appearance and can complement
+          many Southern California home designs.
+        </p>
+      </div>
+
+      <div class="material">
+        <h3>Metal Roofing</h3>
+        <p>
+          Provides a durable roofing option with several
+          profiles, finishes, and design possibilities.
+        </p>
+      </div>
+
+      <div class="material">
+        <h3>Flat Roofing</h3>
+        <p>
+          Suitable for low-slope applications when waterproofing,
+          drainage, and installation details are properly planned.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SECTION 5 -->
+
+  <section class="content-section reveal">
+
+    <div class="eyebrow">05 / Preventive Maintenance</div>
+
+    <h2>Keep Small Roofing Concerns From Becoming Bigger Problems</h2>
+
+    <p>
+      Roofing systems experience gradual wear from sunlight,
+      rainfall, temperature fluctuations, and environmental
+      debris. Over time, these conditions can weaken protective
+      layers, affect seals, and create opportunities for moisture
+      to enter the building. Regular professional inspections
+      help identify developing problems before they become
+      more complicated to resolve.
+    </p>
+
+    <p>
+      Drainage is especially important for flat and low-slope
+      roofing systems. Gutters, outlets, and drainage pathways
+      should remain clear so water can move away from the roof
+      efficiently. Standing water should be investigated
+      because it may indicate drainage or surface issues.
+    </p>
+
+    <p>
+      Interior warning signs also deserve attention. Water
+      stains, peeling paint, damp insulation, and unexplained
+      moisture can indicate a problem that needs investigation.
+      Early assessment can help limit additional property damage.
+    </p>
+
+  </section>
+
+  <!-- SECTION 6 -->
+
+  <section class="content-section reveal">
+
+    <div class="eyebrow">06 / Pasadena Property Considerations</div>
+
+    <h2>Roofing Choices for Different Buildings in Pasadena</h2>
+
+    <p>
+      Pasadena includes a wide range of architectural styles,
+      from traditional homes to contemporary residential
+      properties and commercial buildings. Each structure
+      can have different roofing requirements, making it
+      important to evaluate the existing design before
+      choosing materials or planning improvements.
+    </p>
+
+    <p>
+      Property owners should also consider applicable local
+      building codes, permit requirements, manufacturer
+      installation specifications, and contractor qualifications.
+      These details are important for both repair projects
+      and major roofing replacements.
+    </p>
+
+    <p>
+      A thoughtful approach to roof maintenance and project
+      planning can help property owners maintain attractive,
+      functional, and well-protected buildings over time.
+    </p>
+
+  </section>
+
+</main>
+
+<!-- FINAL CTA -->
+
+<section class="final">
+
+  <div class="eyebrow" style="color:#e4bd94;">
+    SMART ROOFING STARTS WITH INFORMED CHOICES
+  </div>
+
+  <h2>Give Your Property the Protection It Deserves</h2>
+
+  <p>
+    From identifying roofing concerns to selecting suitable
+    materials and arranging regular maintenance, every decision
+    contributes to the condition of your property. Make roofing
+    care an important part of your long-term building plan.
+  </p>
+
+  <a href="https://roofingpasadena.us/" target="_blank" rel="noopener noreferrer" class="button">
+    Explore Roofing Solutions ↗
+  </a>
+
+</section>
+
+<footer>
+  <p>ROOFING<span> / </span>PASADENA</p>
+  <p>Professional Roofing • Property Improvements • Building Care</p>
+</footer>
+
+<script>
+
+/* SCROLL REVEAL */
+
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.12
+});
+
+document.querySelectorAll('.reveal').forEach(element => {
+  revealObserver.observe(element);
+});
+
+
+/* STICKY IMAGE STACK ANIMATION */
+
+const cards = Array.from(
+  document.querySelectorAll('.sticky-card')
+);
+
+const reducedMotion = window.matchMedia(
+  '(prefers-reduced-motion: reduce)'
+).matches;
+
+function updateImageStack() {
+
+  if (reducedMotion) return;
+
+  const viewportHeight = window.innerHeight;
+
+  cards.forEach((card, index) => {
+
+    const visual = card.querySelector('.card-visual');
+
+    if (index === cards.length - 1) {
+      visual.style.transform = 'scale(1)';
+      return;
+    }
+
+    const nextCard = cards[index + 1];
+    const nextRect = nextCard.getBoundingClientRect();
+
+    const start = viewportHeight + 100;
+    const end = 525;
+
+    let progress =
+      (start - nextRect.top) / (start - end);
+
+    progress = Math.max(0, Math.min(1, progress));
+
+    const targetScale =
+      Math.max(0.65, 1 - (cards.length - index - 1) * 0.075);
+
+    const currentScale =
+      1 - ((1 - targetScale) * progress);
+
+    visual.style.transform =
+      `scale(${currentScale})`;
+
+  });
+}
+
+let animationFrame = false;
+
+function handleScroll() {
+
+  if (animationFrame) return;
+
+  animationFrame = true;
+
+  requestAnimationFrame(() => {
+    updateImageStack();
+    animationFrame = false;
+  });
+
+}
+
+window.addEventListener('scroll', handleScroll, {
+  passive: true
+});
+
+window.addEventListener('resize', handleScroll);
+
+updateImageStack();
+
+</script>
+
+</body>
+</html>
